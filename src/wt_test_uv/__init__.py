@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from wt-test-uv!")
+    print("Small tools, carefully made.")
