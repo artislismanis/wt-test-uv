@@ -3,4 +3,4 @@ def total(prices, tax):
     result = 0
     for price in prices:
         result += price
-    return result + tax
+    return result * (1 + tax)
