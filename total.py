@@ -1,2 +1,2 @@
 def total(a, b):
-    return a + a
+    return a + b
