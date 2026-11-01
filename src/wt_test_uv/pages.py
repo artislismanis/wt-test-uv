@@ -8,3 +8,7 @@ def page(items, number, size=10):
 
 def page_count(items, size=10):
     return -(-len(items) // size)
+
+
+def last_page(items, size=10):
+    return page_count(items, size)
