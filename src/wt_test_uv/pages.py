@@ -1,0 +1,10 @@
+"""Splits a list into pages for the --page option."""
+
+
+def page(items, number, size=10):
+    start = number * size
+    return items[start:start + size]
+
+
+def page_count(items, size=10):
+    return len(items) // size
