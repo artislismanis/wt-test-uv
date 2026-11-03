@@ -1,0 +1,13 @@
+from wt_test_uv import greet
+
+
+def test_greet_world():
+    assert greet("World") == "Hello, World!"
+
+
+def test_greet_other_name():
+    assert greet("Artis") == "Hello, Artis!"
+
+
+def test_greet_empty_string():
+    assert greet("") == "Hello, !"
