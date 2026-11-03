@@ -11,4 +11,4 @@ def shout(text: str) -> str:
 
 
 def main() -> None:
-    print("Hello from wt-test-uv!")
+    print("Hello from wt-test-uv! Have a nice day.")
