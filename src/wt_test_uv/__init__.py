@@ -10,5 +10,9 @@ def shout(text: str) -> str:
     return text.upper() + "!"
 
 
+def mumble(text: str) -> str:
+    return "".join(c for c in text.lower() if c not in "aeiou")
+
+
 def main() -> None:
     print("Hello from wt-test-uv!")
