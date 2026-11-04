@@ -11,7 +11,6 @@ def shout(text: str) -> str:
 
 
 def mumble(text: str) -> str:
-    text = text + "x"
     return "".join(c for c in text.lower() if c not in "aeiou")
 
 
