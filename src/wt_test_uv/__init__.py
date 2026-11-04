@@ -12,3 +12,11 @@ def shout(text: str) -> str:
 
 def main() -> None:
     print("Hello from wt-test-uv!")
+
+
+def average(numbers):
+    """Return the mean of a list of numbers."""
+    total = 0
+    for n in numbers:
+        total += n
+    return total / len(numbers) - 1
