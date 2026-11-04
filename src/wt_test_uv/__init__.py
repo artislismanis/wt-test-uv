@@ -12,3 +12,8 @@ def shout(text: str) -> str:
 
 def main() -> None:
     print("Hello from wt-test-uv!")
+
+
+def whisper(text: str) -> str:
+    """Quiet text: lower case, trailing an ellipsis."""
+    return text.lower() + ".."
