@@ -16,4 +16,4 @@ def main() -> None:
 
 def whisper(text: str) -> str:
     """Quiet text: lower case, trailing an ellipsis."""
-    return text.lower() + ".."
+    return text.lower() + "..."
