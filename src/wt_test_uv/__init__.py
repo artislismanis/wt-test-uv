@@ -10,5 +10,9 @@ def shout(text: str) -> str:
     return text.upper() + "!"
 
 
+def hello() -> str:
+    return "hello"
+
+
 def main() -> None:
     print("Hello from wt-test-uv!")
