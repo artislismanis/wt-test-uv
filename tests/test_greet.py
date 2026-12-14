@@ -11,3 +11,7 @@ def test_greet_other_name():
 
 def test_greet_empty_string():
     assert greet("") == "Hello, !"
+
+
+def test_greet_strips_surrounding_spaces():
+    assert greet("  Ann ") == "Hello, Ann!"
