@@ -1,6 +1,7 @@
 # wt-test-uv
 
 Prints a greeting.
+This project uses [uv](https://docs.astral.sh/uv/).
 
 ## Usage
 
