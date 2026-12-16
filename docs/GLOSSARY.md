@@ -1,1 +1,0 @@
-- **Greeting**: a string returned by the package to address a person by name, such as greet and farewell.
