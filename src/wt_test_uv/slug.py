@@ -3,7 +3,7 @@
 import re
 
 
-def slug(text: str) -> str:
+def slugify(text: str) -> str:
     """Lowercase ``text``, join its alphanumeric runs with hyphens.
 
     Characters are classified with ``str.isalnum()``, so Unicode letters are
