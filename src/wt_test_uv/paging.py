@@ -5,6 +5,4 @@ def paginate(items, page, size):
     if size < 1:
         raise ValueError("size must be 1 or more")
     start = (page - 1) * size
-    if start + size > len(items):
-        return []
     return list(items[start : start + size])

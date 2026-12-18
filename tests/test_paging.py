@@ -7,6 +7,10 @@ def test_first_page():
     assert paginate([1, 2, 3, 4, 5], 1, 2) == [1, 2]
 
 
+def test_partial_last_page():
+    assert paginate([1, 2, 3, 4, 5], 3, 2) == [5]
+
+
 def test_page_past_end():
     assert paginate([1, 2, 3, 4, 5], 4, 2) == []
 
