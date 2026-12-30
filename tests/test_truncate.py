@@ -25,6 +25,7 @@ def test_truncate_keeps_text_that_fits(text, limit):
         ("a\tb\ncdefg", 6, "a\tb\nc…"),
         ("abcdef", 1, "…"),
         ("     abc", 4, "…"),
+        ("a" * 19 + "bbbbbbbbbb tail", 20, "a" * 19 + "…"),
     ],
 )
 def test_truncate_cuts_longer_text(text, limit, expected):
@@ -41,7 +42,7 @@ def test_truncate_rejects_limit_below_one(text, limit):
 def _cases():
     rng = random.Random(188)
     for _ in range(500):
-        text = "".join(rng.choices("ab …\t\n", k=rng.randrange(12)))
+        text = "".join(rng.choices("ab …\t\n", k=rng.randrange(40)))
         for limit in range(1, len(text) + 3):
             yield text, limit
 

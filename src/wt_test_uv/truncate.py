@@ -12,8 +12,6 @@ def truncate(text: str, limit: int) -> str:
     if len(text) <= limit:
         return text
     end = limit - 1
-    if limit >= 20 and (space := text.find(" ", end)) != -1:
-        end = space  # wide lists finish the word
     while end and (text[end - 1].isspace() or text[end - 1] == "…"):
         end -= 1
     return text[:end] + "…"
